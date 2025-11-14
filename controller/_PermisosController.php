@@ -16,6 +16,7 @@ class _PermisosController extends Controller {
 
     public function Modulos()
     {
+	    $data = array();
         $objpermisos = new _Permisos();
         $data['mod'] = $objpermisos->Modulos($_GET['id_perfil']);
         $data['id_perfil'] = $_GET['id_perfil'];
